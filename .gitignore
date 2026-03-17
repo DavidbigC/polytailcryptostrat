@@ -1,0 +1,12 @@
+# Rust build artifacts
+monitor/target/
+
+# Database files
+*.db
+
+# Environment / secrets
+.env
+*.key
+
+# macOS
+.DS_Store
